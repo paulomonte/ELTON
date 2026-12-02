@@ -1,0 +1,24 @@
+﻿Variavel,Modelo 1: Mincer Básico,Modelo 2: + Demográficos e Firma,Modelo 3: + EF Ocupação e Setor
+Anos de Estudo (Educ),0.0606*** (0.0087),0.0652*** (0.0075),0.0359*** (0.0038)
+Experiência (Exp),0.0148*** (0.0009),0.0136*** (0.0007),0.0114*** (0.0006)
+Experiência² (Exp²),-0.0001*** (0.0000),-0.0001*** (0.0000),-0.0001*** (0.0000)
+Feminino (ref: Masculino),—,-0.1609*** (0.0046),-0.1157*** (0.0033)
+Indígena (ref: Branca),—,-0.1079*** (0.0266),-0.0643*** (0.0149)
+Preta (ref: Branca),—,-0.0633** (0.0308),-0.0389*** (0.0102)
+Amarela (ref: Branca),—,-0.0532 (0.0362),-0.0370** (0.0186)
+Parda (ref: Branca),—,-0.0636** (0.0289),-0.0266** (0.0124)
+Não identificado (ref: Branca),—,-0.1512*** (0.0197),-0.0896*** (0.0080)
+Porte: Pequena (20 a 99),—,0.1346*** (0.0090),0.1150*** (0.0068)
+Porte: Média (100 a 499),—,0.2315*** (0.0187),0.2131*** (0.0132)
+Porte: Grande (500+),—,0.1556*** (0.0347),0.2193*** (0.0429)
+Constante,6.3865*** (0.0857),6.3627*** (0.0522),6.4922*** (0.1132)
+Observações (N),"364,212","364,212","364,212"
+Clusters (Municípios),222,222,222
+R²,0.1577,0.2275,0.4618
+R² Ajustado,0.1577,0.2274,0.4617
+Pico da Experiência (anos),121.6,128.0,74.4
+Controles Demográficos (Sexo/Raça),Não,Sim,Sim
+Controles de Firma (Porte),Não,Sim,Sim
+EF Grande Grupo CBO (1º díg.),Não,Não,Sim (10 grupos)
+EF Divisão CNAE (2 díg.),Não,Não,Sim (84 divisões)
+Tipo de Erro-Padrão,cluster(municipio),cluster(municipio),cluster(municipio)

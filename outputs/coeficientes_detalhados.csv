@@ -1,0 +1,31 @@
+﻿model_key,model_label,term,group,label,coef,std_err,t_stat,p_value,stars,ci_low,ci_high,pct_effect
+M1,Modelo 1: Mincer Básico,const,Constante,Constante,6.386541,0.085693,74.5279,0.0,***,6.218585,6.554496,
+M1,Modelo 1: Mincer Básico,anos_estudo,Capital Humano,Anos de Estudo (Educ),0.060616,0.00873,6.9435,0.0,***,0.043506,0.077727,
+M1,Modelo 1: Mincer Básico,experiencia,Capital Humano,Experiência (Exp),0.014758,0.000903,16.3399,0.0,***,0.012988,0.016528,
+M1,Modelo 1: Mincer Básico,experiencia_quad,Capital Humano,Experiência² (Exp²),-6.1e-05,1.5e-05,-4.065,4.8e-05,***,-9e-05,-3.1e-05,
+M2,Modelo 2: + Demográficos e Firma,const,Constante,Constante,6.362719,0.052234,121.8116,0.0,***,6.260342,6.465096,
+M2,Modelo 2: + Demográficos e Firma,anos_estudo,Capital Humano,Anos de Estudo (Educ),0.065215,0.007466,8.7347,0.0,***,0.050581,0.079848,
+M2,Modelo 2: + Demográficos e Firma,experiencia,Capital Humano,Experiência (Exp),0.013568,0.00072,18.846,0.0,***,0.012157,0.01498,
+M2,Modelo 2: + Demográficos e Firma,experiencia_quad,Capital Humano,Experiência² (Exp²),-5.3e-05,1.6e-05,-3.2523,0.001145,***,-8.5e-05,-2.1e-05,
+M2,Modelo 2: + Demográficos e Firma,sexo_2,Gênero,Feminino (ref: Masculino),-0.160917,0.004607,-34.9323,0.0,***,-0.169946,-0.151888,-14.86
+M2,Modelo 2: + Demográficos e Firma,raca_1,Raça/Cor,Indígena (ref: Branca),-0.107934,0.02661,-4.0561,5e-05,***,-0.160088,-0.055779,-10.23
+M2,Modelo 2: + Demográficos e Firma,raca_4,Raça/Cor,Preta (ref: Branca),-0.063324,0.030833,-2.0538,0.039999,**,-0.123755,-0.002892,-6.14
+M2,Modelo 2: + Demográficos e Firma,raca_6,Raça/Cor,Amarela (ref: Branca),-0.053192,0.036188,-1.4699,0.141591,,-0.124119,0.017735,-5.18
+M2,Modelo 2: + Demográficos e Firma,raca_8,Raça/Cor,Parda (ref: Branca),-0.063554,0.028891,-2.1998,0.02782,**,-0.120179,-0.006929,-6.16
+M2,Modelo 2: + Demográficos e Firma,raca_9,Raça/Cor,Não identificado (ref: Branca),-0.151168,0.019727,-7.6631,0.0,***,-0.189832,-0.112504,-14.03
+M2,Modelo 2: + Demográficos e Firma,porte_pequena,Porte da Firma,Porte: Pequena (20 a 99),0.134613,0.009019,14.9254,0.0,***,0.116936,0.15229,14.41
+M2,Modelo 2: + Demográficos e Firma,porte_media,Porte da Firma,Porte: Média (100 a 499),0.231473,0.01868,12.3918,0.0,***,0.194862,0.268084,26.05
+M2,Modelo 2: + Demográficos e Firma,porte_grande,Porte da Firma,Porte: Grande (500+),0.155597,0.034749,4.4778,8e-06,***,0.08749,0.223703,16.84
+M3,Modelo 3: + EF Ocupação e Setor,const,Constante,Constante,6.492247,0.113249,57.327,0.0,***,6.270282,6.714211,
+M3,Modelo 3: + EF Ocupação e Setor,anos_estudo,Capital Humano,Anos de Estudo (Educ),0.035947,0.00376,9.5615,0.0,***,0.028578,0.043315,
+M3,Modelo 3: + EF Ocupação e Setor,experiencia,Capital Humano,Experiência (Exp),0.011352,0.000588,19.3046,0.0,***,0.0102,0.012505,
+M3,Modelo 3: + EF Ocupação e Setor,experiencia_quad,Capital Humano,Experiência² (Exp²),-7.6e-05,1.4e-05,-5.5734,0.0,***,-0.000103,-4.9e-05,
+M3,Modelo 3: + EF Ocupação e Setor,sexo_2,Gênero,Feminino (ref: Masculino),-0.115664,0.003332,-34.7155,0.0,***,-0.122194,-0.109134,-10.92
+M3,Modelo 3: + EF Ocupação e Setor,raca_1,Raça/Cor,Indígena (ref: Branca),-0.064315,0.014937,-4.3056,1.7e-05,***,-0.093592,-0.035038,-6.23
+M3,Modelo 3: + EF Ocupação e Setor,raca_4,Raça/Cor,Preta (ref: Branca),-0.038918,0.010203,-3.8144,0.000136,***,-0.058916,-0.018921,-3.82
+M3,Modelo 3: + EF Ocupação e Setor,raca_6,Raça/Cor,Amarela (ref: Branca),-0.037,0.01855,-1.9946,0.046091,**,-0.073358,-0.000642,-3.63
+M3,Modelo 3: + EF Ocupação e Setor,raca_8,Raça/Cor,Parda (ref: Branca),-0.026607,0.012359,-2.1529,0.031328,**,-0.05083,-0.002384,-2.63
+M3,Modelo 3: + EF Ocupação e Setor,raca_9,Raça/Cor,Não identificado (ref: Branca),-0.089646,0.008045,-11.1436,0.0,***,-0.105414,-0.073879,-8.57
+M3,Modelo 3: + EF Ocupação e Setor,porte_pequena,Porte da Firma,Porte: Pequena (20 a 99),0.114987,0.006831,16.8328,0.0,***,0.101598,0.128376,12.19
+M3,Modelo 3: + EF Ocupação e Setor,porte_media,Porte da Firma,Porte: Média (100 a 499),0.213094,0.013235,16.1014,0.0,***,0.187155,0.239034,23.75
+M3,Modelo 3: + EF Ocupação e Setor,porte_grande,Porte da Firma,Porte: Grande (500+),0.219346,0.042919,5.1107,0.0,***,0.135226,0.303466,24.53

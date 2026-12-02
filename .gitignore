@@ -17,14 +17,14 @@ logs/
 *.part
 
 # Dados brutos e processados pesados (preservando .gitkeep)
-data/raw/*
+#data/raw/*
 !data/raw/.gitkeep
-data/processed/*
+#data/processed/*
 !data/processed/.gitkeep
 
 # Saídas geradas pela View
-outputs/*
-!outputs/.gitkeep
+#outputs/*
+#!outputs/.gitkeep
 
 # Notebooks checkpoints
 .ipynb_checkpoints/
