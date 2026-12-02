@@ -1,0 +1,14 @@
+# Manipulação e análise de dados (conforme arquitetura do projeto)
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualização de dados
+matplotlib>=3.7.0
+seaborn>=0.13.0
+plotly>=5.18.0
+
+# Modelagem econométrica (Etapa 3)
+statsmodels>=0.14.0
+
+# Testes automatizados
+pytest>=8.0.0
